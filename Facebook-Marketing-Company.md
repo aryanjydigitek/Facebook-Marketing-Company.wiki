@@ -1,0 +1,8 @@
+**# Facebook Marketing Company**
+
+Does your company have the trust and confidence that it requires from **[Facebook Marketing Company](https://jydigitek.com/social-media-marketing/)** ? Build your online brand's recognition and establish lasting connections with your clients and your followers via Social Media Marketing (SMM).
+JY Technologies Consultant Pvt Ltd is a provider of social media marketing services for small and medium-sized businesses, as well as multi-location companies. If you're an entrepreneur-type business or a Fortune 500 company, our social media marketing experts will help you in your marketing campaign.
+
+![](https://miro.medium.com/max/1400/1*vq5wcZBWzkm2qjMvqclGGw.jpeg)
+
+Marketing via social media is a digital marketing strategy that makes use of various social media platforms, like Facebook, Twitter, LinkedIn and Pinterest to build branding recognition, draw the attention of customers and connect brands with a wider and more diverse segment of the population. Marketing on social media for small-sized businesses and larger enterprises is a great approach to connect with your potential customers wherever they spend their time online, and increase the engagement of your brand. A flexible, data-driven, and dynamic social media marketing plan could yield amazing results for your business and transform your customers into brand advocates. Additionally, an innovative Social media-based marketing plan will positively affect the effectiveness of your Search Engine Optimization (SEO) along with your digital marketing strategies, resulting in more leads and revenue streams for your business.
